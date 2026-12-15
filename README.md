@@ -1,3 +1,9 @@
+> **What this is:** An MCP bridge for running computer-use agents inside isolated virtual sandboxes without disturbing the host screen.
+> **Who it's for:** AI-agent developers needing headless browser and desktop sandboxes over the Model Context Protocol.
+> **Status:** Preview (v0.2.0) — 2026-12-15
+
+---
+
 # Antigravity CUA Bridge (v0.2.0)
 
 [![CI](https://github.com/tanushgargjanuary-bot/antigravity-cua/actions/workflows/ci.yml/badge.svg)](https://github.com/tanushgargjanuary-bot/antigravity-cua/actions/workflows/ci.yml)
